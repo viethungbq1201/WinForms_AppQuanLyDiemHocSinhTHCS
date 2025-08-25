@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Btl_hsk_Quanlydiemhocsinh</RootNamespace>
+    <AssemblyName>Btl_hsk_Quanlydiemhocsinh</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AxShockwaveFlashObjects, Version=1.0.0.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Acc_admin\Diem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_admin\Diem.Designer.cs">
+      <DependentUpon>Diem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_admin\FormReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_admin\FormReport.Designer.cs">
+      <DependentUpon>FormReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_admin\Giaovien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_admin\Giaovien.Designer.cs">
+      <DependentUpon>Giaovien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_admin\Hocsinh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_admin\Hocsinh.Designer.cs">
+      <DependentUpon>Hocsinh.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_admin\Lophoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_admin\Lophoc.Designer.cs">
+      <DependentUpon>Lophoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_admin\Monhoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_admin\Monhoc.Designer.cs">
+      <DependentUpon>Monhoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_admin\Namhoc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_admin\Namhoc.Designer.cs">
+      <DependentUpon>Namhoc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_admin\Report\CrystalReport1_Diem.cs">
+      <DependentUpon>CrystalReport1_Diem.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Acc_admin\Report\CrystalReport1_diemhs.cs">
+      <DependentUpon>CrystalReport1_diemhs.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Acc_admin\Report\CrystalReport1_GiaoVien.cs">
+      <DependentUpon>CrystalReport1_GiaoVien.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Acc_admin\Report\CrystalReport1_hocsinh.cs">
+      <DependentUpon>CrystalReport1_hocsinh.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Acc_admin\Report\CrystalReport1_locdiem.cs">
+      <DependentUpon>CrystalReport1_locdiem.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Acc_admin\Report\CrystalReport1_LocGiaovien.cs">
+      <DependentUpon>CrystalReport1_LocGiaovien.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Acc_admin\Report\CrystalReport1_Lochocsinh.cs">
+      <DependentUpon>CrystalReport1_Lochocsinh.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Acc_admin\Report\CrystalReport1_lophoc.cs">
+      <DependentUpon>CrystalReport1_lophoc.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Acc_admin\Report\CrystalReport1_Monhoc.cs">
+      <DependentUpon>CrystalReport1_Monhoc.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Acc_admin\Thi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_admin\Thi.Designer.cs">
+      <DependentUpon>Thi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_admin\Thongtinchitiet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_admin\Thongtinchitiet.Designer.cs">
+      <DependentUpon>Thongtinchitiet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_hocsinh\Diem_hs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_hocsinh\Diem_hs.Designer.cs">
+      <DependentUpon>Diem_hs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Acc_hocsinh\Thongtin_hs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Acc_hocsinh\Thongtin_hs.Designer.cs">
+      <DependentUpon>Thongtin_hs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Btl_QuanlydiemhocsinhDataSet.Designer.cs">
+      <DependentUpon>Btl_QuanlydiemhocsinhDataSet.xsd</DependentUpon>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Btl_QuanlydiemhocsinhDataSet1.cs">
+      <DependentUpon>Btl_QuanlydiemhocsinhDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Btl_QuanlydiemhocsinhDataSet1.Designer.cs">
+      <DependentUpon>Btl_QuanlydiemhocsinhDataSet1.xsd</DependentUpon>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Connectionstring\connect.cs" />
+    <Compile Include="Dangnhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dangnhap.Designer.cs">
+      <DependentUpon>Dangnhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="itemTrangchu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="itemTrangchu.Designer.cs">
+      <DependentUpon>itemTrangchu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Quenmatkhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Quenmatkhau.Designer.cs">
+      <DependentUpon>Quenmatkhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Thongtintaikhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Thongtintaikhoan.Designer.cs">
+      <DependentUpon>Thongtintaikhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Trangchu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trangchu.Designer.cs">
+      <DependentUpon>Trangchu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Xulydulieu\Xulydangnhap\Dangnhap.cs" />
+    <Compile Include="Xulydulieu\Xulydangnhap\Quenmatkhau.cs" />
+    <Compile Include="Xulydulieu\Xulythongtintk\thongtintaikhoan.cs" />
+    <EmbeddedResource Include="Acc_admin\Diem.resx">
+      <DependentUpon>Diem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\FormReport.resx">
+      <DependentUpon>FormReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Giaovien.resx">
+      <DependentUpon>Giaovien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Hocsinh.resx">
+      <DependentUpon>Hocsinh.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Lophoc.resx">
+      <DependentUpon>Lophoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Monhoc.resx">
+      <DependentUpon>Monhoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Namhoc.resx">
+      <DependentUpon>Namhoc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Report\CrystalReport1_Diem.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1_Diem.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Report\CrystalReport1_diemhs.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1_diemhs.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Report\CrystalReport1_GiaoVien.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1_GiaoVien.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Report\CrystalReport1_hocsinh.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1_hocsinh.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Report\CrystalReport1_locdiem.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1_locdiem.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Report\CrystalReport1_LocGiaovien.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1_LocGiaovien.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Report\CrystalReport1_Lochocsinh.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1_Lochocsinh.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Report\CrystalReport1_lophoc.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1_lophoc.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Report\CrystalReport1_Monhoc.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CrystalReport1_Monhoc.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Thi.resx">
+      <DependentUpon>Thi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_admin\Thongtinchitiet.resx">
+      <DependentUpon>Thongtinchitiet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_hocsinh\Diem_hs.resx">
+      <DependentUpon>Diem_hs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Acc_hocsinh\Thongtin_hs.resx">
+      <DependentUpon>Thongtin_hs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dangnhap.resx">
+      <DependentUpon>Dangnhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="itemTrangchu.resx">
+      <DependentUpon>itemTrangchu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Quenmatkhau.resx">
+      <DependentUpon>Quenmatkhau.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Thongtintaikhoan.resx">
+      <DependentUpon>Thongtintaikhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trangchu.resx">
+      <DependentUpon>Trangchu.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Btl_QuanlydiemhocsinhDataSet.xsc">
+      <DependentUpon>Btl_QuanlydiemhocsinhDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Btl_QuanlydiemhocsinhDataSet.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Btl_QuanlydiemhocsinhDataSet.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Btl_QuanlydiemhocsinhDataSet.xss">
+      <DependentUpon>Btl_QuanlydiemhocsinhDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Btl_QuanlydiemhocsinhDataSet1.xsc">
+      <DependentUpon>Btl_QuanlydiemhocsinhDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Btl_QuanlydiemhocsinhDataSet1.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Btl_QuanlydiemhocsinhDataSet1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Btl_QuanlydiemhocsinhDataSet1.xss">
+      <DependentUpon>Btl_QuanlydiemhocsinhDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

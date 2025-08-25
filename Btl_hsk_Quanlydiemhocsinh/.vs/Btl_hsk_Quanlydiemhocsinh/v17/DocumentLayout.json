@@ -1,0 +1,599 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|d:\\h\u1ECDc\\lt hsk\\btl_final\\btl_hsk_quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\thongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\thongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\thi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\thi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Btl_hsk_Quanlydiemhocsinh||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\thongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\thongtintaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\itemtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\itemtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\itemtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\itemtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\xulydulieu\\xulydangnhap\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\xulydulieu\\xulydangnhap\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_diem.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_diem.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\lophoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_hocsinh\\diem_hs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_hocsinh\\diem_hs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\quenmatkhau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\btl_quanlydiemhocsinhdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\btl_quanlydiemhocsinhdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\formreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\formreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\thi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\thi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\giaovien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\giaovien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\giaovien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\giaovien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\trangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\monhoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\hocsinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\hocsinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\hocsinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\hocsinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_locgiaovien.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_locgiaovien.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_giaovien.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_giaovien.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_monhoc.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_monhoc.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\connectionstring\\connect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\connectionstring\\connect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_lochocsinh.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_lochocsinh.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_diemhs.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_diemhs.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_hocsinh.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\acc_admin\\report\\crystalreport1_hocsinh.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\properties\\settings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\btl_hsk_quanlydiemhocsinh\\properties\\settings.settings||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6F43AB51-8FA3-4BB0-B150-9DDD15782EE8}|Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj|solutionrelative:btl_hsk_quanlydiemhocsinh\\properties\\settings.settings||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Thi.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Thi.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Thi.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Thi.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Thi.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwHEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T01:23:37.865Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Trangchu.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Trangchu.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Trangchu.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Trangchu.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Trangchu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T16:05:48.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Thongtintaikhoan.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Thongtintaikhoan.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Thongtintaikhoan.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Thongtintaikhoan.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Thongtintaikhoan.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwDMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:54:21.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Hocsinh.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Hocsinh.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Hocsinh.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Hocsinh.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Hocsinh.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAADwv+sAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T16:04:41.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Lophoc.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Lophoc.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Lophoc.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Lophoc.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Lophoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T17:51:17.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Monhoc.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Monhoc.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Monhoc.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Monhoc.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Monhoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T17:51:17.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\App.config",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\App.config",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\App.config",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-03-20T13:50:27.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Btl_hsk_Quanlydiemhocsinh",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-03-20T14:29:03.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Thongtintaikhoan.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Thongtintaikhoan.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Thongtintaikhoan.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Thongtintaikhoan.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Thongtintaikhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:53:17.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Program.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Program.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Program.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T14:18:36.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dangnhap.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Dangnhap.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Dangnhap.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Dangnhap.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Dangnhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:53:14.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Thi.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Thi.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Thi.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Thi.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Thi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T01:22:15.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "itemTrangchu.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\itemTrangchu.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\itemTrangchu.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\itemTrangchu.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\itemTrangchu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:53:15.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Diem_hs.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_hocsinh\\Diem_hs.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_hocsinh\\Diem_hs.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_hocsinh\\Diem_hs.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_hocsinh\\Diem_hs.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:53:56.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "itemTrangchu.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\itemTrangchu.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\itemTrangchu.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\itemTrangchu.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\itemTrangchu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:54:16.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CrystalReport1_Diem.rpt",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Diem.rpt",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Diem.rpt",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Diem.rpt",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Diem.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPdSURBVDhPrZRbaBxVGMf/c9nd2Vuyu9nN5m7aStI2oWtSCBgtWgj10oe2D2Le1FRRBBEk\u002BCJo8amIIL5U0BfFF6mFalOs0CdrWqhJNkmTUEyyzaXuJpvsdXZ2dnauntmdbJvEvvkb/pxvZr7vP\u002Bec\u002BTj4XzEMg7LCCj39z7/y6vC7n1m3T2RtaWHi8ncXP7Bud8FaYwVPnS94pPeZgcihIBiGBkWuvfyzXcC0P9SsKrJ08\u002Br3XxbymaT1qgJjjRXaOrsiz518\u002BdyJSCv8Xid8HgcCXo7Ej1QQZciGrf7EswN9W\u002BlMLpva3hCLfNayAG2NNcw50RSFYklBtiAhs0diWYXXZcfxo23O4fMfXewbHHrNWx8IV6v/w7AGcSa\u002B\u002B0VebeVEXBuPgSezPT383qdDZ98YrRY9YYYmDKlm6KpkWsLvxhg2qTjaw14M9rRg4EgTBntbcKCtwel2OzmrbLchRUxoYmBe5kjTNAS6gHvGLK4LV/FD/lssUBMIB9xosuThbOSjj2z2GJr7txNTyGgpLGl/Y5G6j/viPH4VruAX4WfMKzOVD5qzN/Meh2ZcjRxRHZGPste7dIOGphuQjCKiUhTjpXFojAyH7oCmabjJ38Cl9FfIKCkYlLbPkG0\u002Bc/lFQI\u002BQOEg1cpGlDYP8TQVjxetYLi9DhYZcKYdCloeqqSQViKYn8f7GCL4\u002BdolsjrPqZMF\u002B8\u002BExV1lRfGleaY5tlP0zqzIu/JQC6\u002BtCOryCXDgKw6OD1hhIs2WU4xI6mjsx\u002BvrHaORCyFCCZVWFVgtri7qw/mebt3Br4BC73NPBIZGWEVsM4uFsL9KrByGyAkkkWxFX0cf24/zRt/FC6CQ8Ns\u002B\u002BJTM5tX47OrOwSp6vdbb6Q4c73Kc4O4tYUkN6MwRKDsLuT0HMJ/CU1I43B0bw1tBIxcjUZlpAdGpqYvavWzcqhrH524jN39FFxVZk65qebm1uOHeqP4BkXsc2r0NM\u002BWE8OAy7L4rPX/oEZyJnwZI22WmvZKaE6ejkxPTdqmGtbebu/oa529dgt7FwO\u002B3obnGgI2iDi2PgdzRg9MAFdLl6YZBcilSZKzXbj5whtVYzqRlKRR6lYp4kUzBbJ1cCNFJZ72Hhd9sRtIXB6nboul5b7uPaoWZoompAtghMLEuIZwxyhDFoD9LoDqvI8SISKQFxcnytb/E1lWS1cpjssOs8pGiGVw37yty61Ej\u002BC9cZouBlVTHoKKTWE7liOsvL0EpaucSbK6\u002BR2kqsWeFuw5YAN336eOCLsqK\u002BIxSl7rwgI54UZhaWtn9cXElOKqr28N6dMX7qjyuKVbIH4F/CwpxOdjf1iQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-03-20T15:13:38.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dangnhap.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Xulydulieu\\Xulydangnhap\\Dangnhap.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Xulydulieu\\Xulydangnhap\\Dangnhap.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Xulydulieu\\Xulydangnhap\\Dangnhap.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Xulydulieu\\Xulydangnhap\\Dangnhap.cs",
+              "ViewState": "AgIAAC0AAACA0MzMzEwQwEAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T13:51:37.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Hocsinh.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Hocsinh.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Hocsinh.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Hocsinh.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Hocsinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T17:51:04.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Monhoc.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Monhoc.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Monhoc.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Monhoc.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Monhoc.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwEQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T00:44:52.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Quenmatkhau.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Quenmatkhau.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Quenmatkhau.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Quenmatkhau.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Quenmatkhau.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T13:51:00.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Giaovien.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Giaovien.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Giaovien.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Giaovien.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Giaovien.cs",
+              "ViewState": "AgIAABcCAAAAAAAAAAAgwCcCAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T15:40:47.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Giaovien.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Giaovien.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Giaovien.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Giaovien.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\Giaovien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T15:40:45.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormReport.cs [Design]",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\FormReport.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\FormReport.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\FormReport.cs [Design]",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\FormReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T16:05:54.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Btl_QuanlydiemhocsinhDataSet.xsd",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Btl_QuanlydiemhocsinhDataSet.xsd",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Btl_QuanlydiemhocsinhDataSet.xsd",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Btl_QuanlydiemhocsinhDataSet.xsd",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Btl_QuanlydiemhocsinhDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-03-20T14:34:45.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Trangchu.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Trangchu.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Trangchu.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Trangchu.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Trangchu.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T17:46:30.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CrystalReport1_LocGiaovien.rpt",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_LocGiaovien.rpt",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_LocGiaovien.rpt",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_LocGiaovien.rpt",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_LocGiaovien.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO\u002BSURBVDhPdVRbTBxVGP7O3HYuO7PLXlgsFFo2pRdTUXuhaClgjTXxqWo0MU0aTZo\u002BNFET64tNSXhU39QXn33RxBjTWnwwBmpagoYESaG0iYJbukhh112WZa8zczwzu6xbdv1m/pycf\u002Bb//sv5/0NQh7k5KvF8wrPBk8f0OyFkiubRo\u002B256vY/WNanjxnOzC\u002Bf01T5AsdxSlXVFPGV1L1EJnv5tTNPr1VVzfH7wsoHqUwua9s2bSaWI5ZNf51ZMn\u002B6vfD52M93olXTGrjqWgNxHpZxvThaF9R90RrSeb\u002BuvCN5\u002BCvXxqcPVD5W0EC4E5Q6LNRdHWGRIuDTEAn51KBff90rey9dn7zfXv39/wmZucPjiu0SsdVmOiamZUEUOLT4VN1Q5fMe0zrFnLlpNCWkzNjJzSFyo2LPlpVDzirAYnvZI8KreRAMqAgENF1VRK1iyQgH35vxD54flxmD68GpESVORBUydgZYLa/js9UvMPLHVfyZXaw5cn/eAe5gtzSyu6fl7bNXp168/zDfkc2ZXKlsuSmyU0XG2kTMjKFACxhbH8Mnix8jthVDmaXtOHN46yG8NagvTc4XBtKbwsXZpXz4UeaRp7PVgz0RBVq4gDjPyEgeTwgRcCyJ79a\u002BhWmbuNTxLg5oBxsJk6nkV8ej8uRGTurbyOPcX2tm69S9LKdJRUT65iF0/Y1ObwdKKIJkWF2TFm6sXIeR8uHKsyMNhNzZ4WfSN39cnU2sJ77e08pNnO7Vykf2GYinZfxyG7h5dw43Mj9gPDWO9N007N8sGLMG9uZ6UMiV3Taqh3vKo6PD5oU3\u002B1OsBf7patPsFw7LeKpbB0n3Ymt6CIlVEcl8AqVEEb4tP97v\u002Bwgndp1ixo1NUqchlM0wVRUJYb\u002BMgf0cCOeHlDkGOjcAmjIQFtrw4ZlRHNvXj3AgCFn2OHYV8yoaXDijJokCdIWtHgG8FAK3/By646/i4onLOBI9jmBLC1TFuT\u002BIOwD1aIyZVblsUcSSgEkFeL0qdgfbcHrXSzgZHWBzHIKmMjLm2OnVnb3YQFgoU9xZtnBrSUFHRMeTXQoGDqno3WuwyPy1yJzD2G7\u002BetQIv7w2rcbSxJh9SMhiSka03cDQIQlD\u002B22c7AE6wxJ8ugrdy/qTjZ2uySxSCTzPwapyONiuKPn\u002B1oJX4eVXiCAPEyKIokChSFzJLhdKBGUq8mwemyBfLGMzn//m5ecPT7H6V\u002BbXgXNbTExMeESxTcxkeGIYFvV6/faDB3GaD5Wakm2D9PeX3iCEBQr8C1v5rdrq4fLhAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-03-20T16:10:44.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CrystalReport1_GiaoVien.rpt",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_GiaoVien.rpt",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_GiaoVien.rpt",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_GiaoVien.rpt",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_GiaoVien.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO\u002BSURBVDhPdVRbTBxVGP7O3HYuO7PLXlgsFFo2pRdTUXuhaClgjTXxqWo0MU0aTZo\u002BNFET64tNSXhU39QXn33RxBjTWnwwBmpagoYESaG0iYJbukhh112WZa8zczwzu6xbdv1m/pycf\u002Bb//sv5/0NQh7k5KvF8wrPBk8f0OyFkiubRo\u002B256vY/WNanjxnOzC\u002Bf01T5AsdxSlXVFPGV1L1EJnv5tTNPr1VVzfH7wsoHqUwua9s2bSaWI5ZNf51ZMn\u002B6vfD52M93olXTGrjqWgNxHpZxvThaF9R90RrSeb\u002BuvCN5\u002BCvXxqcPVD5W0EC4E5Q6LNRdHWGRIuDTEAn51KBff90rey9dn7zfXv39/wmZucPjiu0SsdVmOiamZUEUOLT4VN1Q5fMe0zrFnLlpNCWkzNjJzSFyo2LPlpVDzirAYnvZI8KreRAMqAgENF1VRK1iyQgH35vxD54flxmD68GpESVORBUydgZYLa/js9UvMPLHVfyZXaw5cn/eAe5gtzSyu6fl7bNXp168/zDfkc2ZXKlsuSmyU0XG2kTMjKFACxhbH8Mnix8jthVDmaXtOHN46yG8NagvTc4XBtKbwsXZpXz4UeaRp7PVgz0RBVq4gDjPyEgeTwgRcCyJ79a\u002BhWmbuNTxLg5oBxsJk6nkV8ej8uRGTurbyOPcX2tm69S9LKdJRUT65iF0/Y1ObwdKKIJkWF2TFm6sXIeR8uHKsyMNhNzZ4WfSN39cnU2sJ77e08pNnO7Vykf2GYinZfxyG7h5dw43Mj9gPDWO9N007N8sGLMG9uZ6UMiV3Taqh3vKo6PD5oU3\u002B1OsBf7patPsFw7LeKpbB0n3Ymt6CIlVEcl8AqVEEb4tP97v\u002Bwgndp1ixo1NUqchlM0wVRUJYb\u002BMgf0cCOeHlDkGOjcAmjIQFtrw4ZlRHNvXj3AgCFn2OHYV8yoaXDijJokCdIWtHgG8FAK3/By646/i4onLOBI9jmBLC1TFuT\u002BIOwD1aIyZVblsUcSSgEkFeL0qdgfbcHrXSzgZHWBzHIKmMjLm2OnVnb3YQFgoU9xZtnBrSUFHRMeTXQoGDqno3WuwyPy1yJzD2G7\u002BetQIv7w2rcbSxJh9SMhiSka03cDQIQlD\u002B22c7AE6wxJ8ugrdy/qTjZ2uySxSCTzPwapyONiuKPn\u002B1oJX4eVXiCAPEyKIokChSFzJLhdKBGUq8mwemyBfLGMzn//m5ecPT7H6V\u002BbXgXNbTExMeESxTcxkeGIYFvV6/faDB3GaD5Wakm2D9PeX3iCEBQr8C1v5rdrq4fLhAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-03-20T15:13:34.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CrystalReport1_Monhoc.rpt",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Monhoc.rpt",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Monhoc.rpt",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Monhoc.rpt",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Monhoc.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO\u002BSURBVDhPdVRbTBxVGP7O3HYuO7PLXlgsFFo2pRdTUXuhaClgjTXxqWo0MU0aTZo\u002BNFET64tNSXhU39QXn33RxBjTWnwwBmpagoYESaG0iYJbukhh112WZa8zczwzu6xbdv1m/pycf\u002Bb//sv5/0NQh7k5KvF8wrPBk8f0OyFkiubRo\u002B256vY/WNanjxnOzC\u002Bf01T5AsdxSlXVFPGV1L1EJnv5tTNPr1VVzfH7wsoHqUwua9s2bSaWI5ZNf51ZMn\u002B6vfD52M93olXTGrjqWgNxHpZxvThaF9R90RrSeb\u002BuvCN5\u002BCvXxqcPVD5W0EC4E5Q6LNRdHWGRIuDTEAn51KBff90rey9dn7zfXv39/wmZucPjiu0SsdVmOiamZUEUOLT4VN1Q5fMe0zrFnLlpNCWkzNjJzSFyo2LPlpVDzirAYnvZI8KreRAMqAgENF1VRK1iyQgH35vxD54flxmD68GpESVORBUydgZYLa/js9UvMPLHVfyZXaw5cn/eAe5gtzSyu6fl7bNXp168/zDfkc2ZXKlsuSmyU0XG2kTMjKFACxhbH8Mnix8jthVDmaXtOHN46yG8NagvTc4XBtKbwsXZpXz4UeaRp7PVgz0RBVq4gDjPyEgeTwgRcCyJ79a\u002BhWmbuNTxLg5oBxsJk6nkV8ej8uRGTurbyOPcX2tm69S9LKdJRUT65iF0/Y1ObwdKKIJkWF2TFm6sXIeR8uHKsyMNhNzZ4WfSN39cnU2sJ77e08pNnO7Vykf2GYinZfxyG7h5dw43Mj9gPDWO9N007N8sGLMG9uZ6UMiV3Taqh3vKo6PD5oU3\u002B1OsBf7patPsFw7LeKpbB0n3Ymt6CIlVEcl8AqVEEb4tP97v\u002Bwgndp1ixo1NUqchlM0wVRUJYb\u002BMgf0cCOeHlDkGOjcAmjIQFtrw4ZlRHNvXj3AgCFn2OHYV8yoaXDijJokCdIWtHgG8FAK3/By646/i4onLOBI9jmBLC1TFuT\u002BIOwD1aIyZVblsUcSSgEkFeL0qdgfbcHrXSzgZHWBzHIKmMjLm2OnVnb3YQFgoU9xZtnBrSUFHRMeTXQoGDqno3WuwyPy1yJzD2G7\u002BetQIv7w2rcbSxJh9SMhiSka03cDQIQlD\u002B22c7AE6wxJ8ugrdy/qTjZ2uySxSCTzPwapyONiuKPn\u002B1oJX4eVXiCAPEyKIokChSFzJLhdKBGUq8mwemyBfLGMzn//m5ecPT7H6V\u002BbXgXNbTExMeESxTcxkeGIYFvV6/faDB3GaD5Wakm2D9PeX3iCEBQr8C1v5rdrq4fLhAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-03-20T15:13:44.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "connect.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Connectionstring\\connect.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Connectionstring\\connect.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Connectionstring\\connect.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Connectionstring\\connect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T15:42:45.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CrystalReport1_Lochocsinh.rpt",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Lochocsinh.rpt",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Lochocsinh.rpt",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Lochocsinh.rpt",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_Lochocsinh.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO\u002BSURBVDhPdVRbTBxVGP7O3HYuO7PLXlgsFFo2pRdTUXuhaClgjTXxqWo0MU0aTZo\u002BNFET64tNSXhU39QXn33RxBjTWnwwBmpagoYESaG0iYJbukhh112WZa8zczwzu6xbdv1m/pycf\u002Bb//sv5/0NQh7k5KvF8wrPBk8f0OyFkiubRo\u002B256vY/WNanjxnOzC\u002Bf01T5AsdxSlXVFPGV1L1EJnv5tTNPr1VVzfH7wsoHqUwua9s2bSaWI5ZNf51ZMn\u002B6vfD52M93olXTGrjqWgNxHpZxvThaF9R90RrSeb\u002BuvCN5\u002BCvXxqcPVD5W0EC4E5Q6LNRdHWGRIuDTEAn51KBff90rey9dn7zfXv39/wmZucPjiu0SsdVmOiamZUEUOLT4VN1Q5fMe0zrFnLlpNCWkzNjJzSFyo2LPlpVDzirAYnvZI8KreRAMqAgENF1VRK1iyQgH35vxD54flxmD68GpESVORBUydgZYLa/js9UvMPLHVfyZXaw5cn/eAe5gtzSyu6fl7bNXp168/zDfkc2ZXKlsuSmyU0XG2kTMjKFACxhbH8Mnix8jthVDmaXtOHN46yG8NagvTc4XBtKbwsXZpXz4UeaRp7PVgz0RBVq4gDjPyEgeTwgRcCyJ79a\u002BhWmbuNTxLg5oBxsJk6nkV8ej8uRGTurbyOPcX2tm69S9LKdJRUT65iF0/Y1ObwdKKIJkWF2TFm6sXIeR8uHKsyMNhNzZ4WfSN39cnU2sJ77e08pNnO7Vykf2GYinZfxyG7h5dw43Mj9gPDWO9N007N8sGLMG9uZ6UMiV3Taqh3vKo6PD5oU3\u002B1OsBf7patPsFw7LeKpbB0n3Ymt6CIlVEcl8AqVEEb4tP97v\u002Bwgndp1ixo1NUqchlM0wVRUJYb\u002BMgf0cCOeHlDkGOjcAmjIQFtrw4ZlRHNvXj3AgCFn2OHYV8yoaXDijJokCdIWtHgG8FAK3/By646/i4onLOBI9jmBLC1TFuT\u002BIOwD1aIyZVblsUcSSgEkFeL0qdgfbcHrXSzgZHWBzHIKmMjLm2OnVnb3YQFgoU9xZtnBrSUFHRMeTXQoGDqno3WuwyPy1yJzD2G7\u002BetQIv7w2rcbSxJh9SMhiSka03cDQIQlD\u002B22c7AE6wxJ8ugrdy/qTjZ2uySxSCTzPwapyONiuKPn\u002B1oJX4eVXiCAPEyKIokChSFzJLhdKBGUq8mwemyBfLGMzn//m5ecPT7H6V\u002BbXgXNbTExMeESxTcxkeGIYFvV6/faDB3GaD5Wakm2D9PeX3iCEBQr8C1v5rdrq4fLhAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-03-20T15:13:40.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CrystalReport1_diemhs.rpt",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_diemhs.rpt",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_diemhs.rpt",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_diemhs.rpt",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_diemhs.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO\u002BSURBVDhPdVRbTBxVGP7O3HYuO7PLXlgsFFo2pRdTUXuhaClgjTXxqWo0MU0aTZo\u002BNFET64tNSXhU39QXn33RxBjTWnwwBmpagoYESaG0iYJbukhh112WZa8zczwzu6xbdv1m/pycf\u002Bb//sv5/0NQh7k5KvF8wrPBk8f0OyFkiubRo\u002B256vY/WNanjxnOzC\u002Bf01T5AsdxSlXVFPGV1L1EJnv5tTNPr1VVzfH7wsoHqUwua9s2bSaWI5ZNf51ZMn\u002B6vfD52M93olXTGrjqWgNxHpZxvThaF9R90RrSeb\u002BuvCN5\u002BCvXxqcPVD5W0EC4E5Q6LNRdHWGRIuDTEAn51KBff90rey9dn7zfXv39/wmZucPjiu0SsdVmOiamZUEUOLT4VN1Q5fMe0zrFnLlpNCWkzNjJzSFyo2LPlpVDzirAYnvZI8KreRAMqAgENF1VRK1iyQgH35vxD54flxmD68GpESVORBUydgZYLa/js9UvMPLHVfyZXaw5cn/eAe5gtzSyu6fl7bNXp168/zDfkc2ZXKlsuSmyU0XG2kTMjKFACxhbH8Mnix8jthVDmaXtOHN46yG8NagvTc4XBtKbwsXZpXz4UeaRp7PVgz0RBVq4gDjPyEgeTwgRcCyJ79a\u002BhWmbuNTxLg5oBxsJk6nkV8ej8uRGTurbyOPcX2tm69S9LKdJRUT65iF0/Y1ObwdKKIJkWF2TFm6sXIeR8uHKsyMNhNzZ4WfSN39cnU2sJ77e08pNnO7Vykf2GYinZfxyG7h5dw43Mj9gPDWO9N007N8sGLMG9uZ6UMiV3Taqh3vKo6PD5oU3\u002B1OsBf7patPsFw7LeKpbB0n3Ymt6CIlVEcl8AqVEEb4tP97v\u002Bwgndp1ixo1NUqchlM0wVRUJYb\u002BMgf0cCOeHlDkGOjcAmjIQFtrw4ZlRHNvXj3AgCFn2OHYV8yoaXDijJokCdIWtHgG8FAK3/By646/i4onLOBI9jmBLC1TFuT\u002BIOwD1aIyZVblsUcSSgEkFeL0qdgfbcHrXSzgZHWBzHIKmMjLm2OnVnb3YQFgoU9xZtnBrSUFHRMeTXQoGDqno3WuwyPy1yJzD2G7\u002BetQIv7w2rcbSxJh9SMhiSka03cDQIQlD\u002B22c7AE6wxJ8ugrdy/qTjZ2uySxSCTzPwapyONiuKPn\u002B1oJX4eVXiCAPEyKIokChSFzJLhdKBGUq8mwemyBfLGMzn//m5ecPT7H6V\u002BbXgXNbTExMeESxTcxkeGIYFvV6/faDB3GaD5Wakm2D9PeX3iCEBQr8C1v5rdrq4fLhAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-03-20T15:13:35.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CrystalReport1_hocsinh.rpt",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_hocsinh.rpt",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_hocsinh.rpt",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_hocsinh.rpt",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Acc_admin\\report\\CrystalReport1_hocsinh.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAO\u002BSURBVDhPdVRbTBxVGP7O3HYuO7PLXlgsFFo2pRdTUXuhaClgjTXxqWo0MU0aTZo\u002BNFET64tNSXhU39QXn33RxBjTWnwwBmpagoYESaG0iYJbukhh112WZa8zczwzu6xbdv1m/pycf\u002Bb//sv5/0NQh7k5KvF8wrPBk8f0OyFkiubRo\u002B256vY/WNanjxnOzC\u002Bf01T5AsdxSlXVFPGV1L1EJnv5tTNPr1VVzfH7wsoHqUwua9s2bSaWI5ZNf51ZMn\u002B6vfD52M93olXTGrjqWgNxHpZxvThaF9R90RrSeb\u002BuvCN5\u002BCvXxqcPVD5W0EC4E5Q6LNRdHWGRIuDTEAn51KBff90rey9dn7zfXv39/wmZucPjiu0SsdVmOiamZUEUOLT4VN1Q5fMe0zrFnLlpNCWkzNjJzSFyo2LPlpVDzirAYnvZI8KreRAMqAgENF1VRK1iyQgH35vxD54flxmD68GpESVORBUydgZYLa/js9UvMPLHVfyZXaw5cn/eAe5gtzSyu6fl7bNXp168/zDfkc2ZXKlsuSmyU0XG2kTMjKFACxhbH8Mnix8jthVDmaXtOHN46yG8NagvTc4XBtKbwsXZpXz4UeaRp7PVgz0RBVq4gDjPyEgeTwgRcCyJ79a\u002BhWmbuNTxLg5oBxsJk6nkV8ej8uRGTurbyOPcX2tm69S9LKdJRUT65iF0/Y1ObwdKKIJkWF2TFm6sXIeR8uHKsyMNhNzZ4WfSN39cnU2sJ77e08pNnO7Vykf2GYinZfxyG7h5dw43Mj9gPDWO9N007N8sGLMG9uZ6UMiV3Taqh3vKo6PD5oU3\u002B1OsBf7patPsFw7LeKpbB0n3Ymt6CIlVEcl8AqVEEb4tP97v\u002Bwgndp1ixo1NUqchlM0wVRUJYb\u002BMgf0cCOeHlDkGOjcAmjIQFtrw4ZlRHNvXj3AgCFn2OHYV8yoaXDijJokCdIWtHgG8FAK3/By646/i4onLOBI9jmBLC1TFuT\u002BIOwD1aIyZVblsUcSSgEkFeL0qdgfbcHrXSzgZHWBzHIKmMjLm2OnVnb3YQFgoU9xZtnBrSUFHRMeTXQoGDqno3WuwyPy1yJzD2G7\u002BetQIv7w2rcbSxJh9SMhiSka03cDQIQlD\u002B22c7AE6wxJ8ugrdy/qTjZ2uySxSCTzPwapyONiuKPn\u002B1oJX4eVXiCAPEyKIokChSFzJLhdKBGUq8mwemyBfLGMzn//m5ecPT7H6V\u002BbXgXNbTExMeESxTcxkeGIYFvV6/faDB3GaD5Wakm2D9PeX3iCEBQr8C1v5rdrq4fLhAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-03-20T15:13:33.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Dangnhap.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Dangnhap.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Dangnhap.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Dangnhap.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Dangnhap.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T13:59:22.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Settings.Designer.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.Designer.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.Designer.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.Designer.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T14:07:52.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.settings",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.settings",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-03-20T14:16:00.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T14:16:06.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.settings",
+              "ToolTip": "D:\\H\u1ECDc\\LT HSK\\BTL_Final\\Btl_hsk_Quanlydiemhocsinh\\Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.settings",
+              "RelativeToolTip": "Btl_hsk_Quanlydiemhocsinh\\Properties\\Settings.settings",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwAEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-03-20T14:09:46.012Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

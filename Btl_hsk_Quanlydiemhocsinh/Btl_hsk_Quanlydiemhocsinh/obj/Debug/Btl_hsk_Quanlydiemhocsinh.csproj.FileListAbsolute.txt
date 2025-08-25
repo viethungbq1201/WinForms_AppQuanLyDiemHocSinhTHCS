@@ -1,0 +1,216 @@
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe.config
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.AssemblyReference.cache
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Properties.Resources.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.GenerateResource.cache
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.CoreCompileInputs.cache
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Trangchu.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Dangnhap.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Quenmatkhau.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Thongtintaikhoan.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.itemTrangchu.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Giaovien.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Monhoc.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Lophoc.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Shared.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\stdole.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.CopyComplete
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\AxShockwaveFlashObjects.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\ShockwaveFlashObjects.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.FormReport.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Namhoc.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Hocsinh.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Diem.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Thongtinchitiet.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe.config
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\AxShockwaveFlashObjects.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Shared.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\ShockwaveFlashObjects.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\stdole.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.AssemblyReference.cache
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Diem.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.FormReport.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Giaovien.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Hocsinh.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Lophoc.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Monhoc.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Namhoc.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Thongtinchitiet.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Dangnhap.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.itemTrangchu.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Properties.Resources.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Quenmatkhau.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Thongtintaikhoan.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Trangchu.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.GenerateResource.cache
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.CoreCompileInputs.cache
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.CopyComplete
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_hocsinh.Thongtin_hs.resources
+D:\C#\Btl_hsk_Quanlydiemhocsinh9_4\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_hocsinh.Diem_hs.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe.config
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\stdole.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.AssemblyReference.cache
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Diem.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.FormReport.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Giaovien.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Hocsinh.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Lophoc.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Monhoc.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Namhoc.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Thongtinchitiet.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_hocsinh.Diem_hs.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_hocsinh.Thongtin_hs.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Dangnhap.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.itemTrangchu.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Properties.Resources.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Quenmatkhau.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Thongtintaikhoan.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Trangchu.resources
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.GenerateResource.cache
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.CoreCompileInputs.cache
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.CopyComplete
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+C:\Users\trant\Downloads\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe.config
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\stdole.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Diem.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.FormReport.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Giaovien.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Hocsinh.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Lophoc.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Monhoc.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Namhoc.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Thongtinchitiet.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_hocsinh.Diem_hs.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_hocsinh.Thongtin_hs.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Dangnhap.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.itemTrangchu.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Properties.Resources.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Quenmatkhau.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Thongtintaikhoan.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Trangchu.resources
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.GenerateResource.cache
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_.89E3354E.Up2Date
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+C:\Users\User\Downloads\Hsk-20250310T014350Z-001 (2)\Hsk-20250310T014350Z-001\Hsk\Btl_hsk_QuanlydiemhocsinhFull\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe.config
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Shared.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\ShockwaveFlashObjects.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\stdole.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.AssemblyReference.cache
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Diem.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.FormReport.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Giaovien.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Hocsinh.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Lophoc.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Monhoc.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Namhoc.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Thongtinchitiet.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_hocsinh.Diem_hs.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_hocsinh.Thongtin_hs.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Dangnhap.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.itemTrangchu.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Properties.Resources.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Quenmatkhau.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Thongtintaikhoan.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Trangchu.resources
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.GenerateResource.cache
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.csproj.CoreCompileInputs.cache
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_.89E3354E.Up2Date
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.exe
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.pdb
+D:\Học\LT HSK\BTL_Final\Btl_hsk_Quanlydiemhocsinh\Btl_hsk_Quanlydiemhocsinh\obj\Debug\Btl_hsk_Quanlydiemhocsinh.Acc_admin.Thi.resources
